@@ -1,0 +1,27 @@
+{
+  "status": "completed",
+  "dataset": "<PROJECT_ROOT>/Data/S2Looking",
+  "split": "test",
+  "checkpoint_sha256": null,
+  "threshold": null,
+  "metrics": {
+    "changed_f1": 0.647661259791199,
+    "iou": 0.47891940128196003,
+    "precision": 0.7364644324226218,
+    "recall": 0.5779694721726166,
+    "macro_f1": 0.8219067192698946,
+    "changed_area_error_pixels_per_pair": 5046.021,
+    "changed_area_error_fraction_of_grid": 0.004812260627746582,
+    "pairs": 1000,
+    "scored_pixels": 1048576000,
+    "reference_changed_pixels": 12693468,
+    "predicted_changed_pixels": 9961699
+  },
+  "calibration_scores": [],
+  "seconds": 3.1778404639990185,
+  "inference_seconds": null,
+  "validation_error_examples": [],
+  "reported_external_inference_seconds": 206.1019073770949,
+  "checkpoint_source": "https://github.com/SvenLigensa/building-change-detection/blob/main/models/model_checkpoints.txt",
+  "result_type": "local_published_weights"
+}

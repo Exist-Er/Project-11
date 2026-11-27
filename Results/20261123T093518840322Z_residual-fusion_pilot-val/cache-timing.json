@@ -1,0 +1,8 @@
+{
+  "pairs": 168,
+  "changeformer_seconds": 133.72216478299924,
+  "rfdetr_seconds": 16.87480783301362,
+  "io_seconds": 14.141014973012716,
+  "seconds": 169.23990866900022,
+  "seconds_per_pair": 1.007380408744049
+}

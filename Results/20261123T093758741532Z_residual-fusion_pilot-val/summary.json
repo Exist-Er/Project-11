@@ -1,0 +1,187 @@
+{
+  "status": "completed",
+  "checkpoint_source": "Frozen ChangeFormer and RF-DETR; locally trained residual fusion",
+  "metrics": {
+    "changed_f1": 0.7564447864563294,
+    "iou": 0.6082920792079208,
+    "precision": 0.7144760751059963,
+    "recall": 0.8036517236680747,
+    "macro_f1": 0.8777679467602356,
+    "changed_area_error_pixels_per_pair": 1132.0,
+    "changed_area_error_fraction_of_grid": 0.001079559326171875,
+    "pairs": 2,
+    "scored_pixels": 2097152,
+    "reference_changed_pixels": 7339,
+    "predicted_changed_pixels": 8255,
+    "new_construction_f1": 0.8090534979423868,
+    "new_construction_precision": 0.7144760751059963,
+    "demolition_f1": 0.0,
+    "demolition_precision": 0.0
+  },
+  "methods": {
+    "changeformer_0.50": {
+      "changed_f1": 0.7535862288810966,
+      "iou": 0.6046035805626598,
+      "precision": 0.7081236520488857,
+      "recall": 0.8052868238179588,
+      "macro_f1": 0.8763306410731511,
+      "changed_area_error_pixels_per_pair": 1177.5,
+      "changed_area_error_fraction_of_grid": 0.0011229515075683594,
+      "pairs": 2,
+      "scored_pixels": 2097152,
+      "reference_changed_pixels": 7339,
+      "predicted_changed_pixels": 8346,
+      "new_construction_f1": 0.8056710517347148,
+      "new_construction_precision": 0.7081236520488857,
+      "demolition_f1": 0.0,
+      "demolition_precision": 0.0
+    },
+    "changeformer_tuned": {
+      "changed_f1": 0.7673828906979848,
+      "iou": 0.6225638804677349,
+      "precision": 0.7519288609912383,
+      "recall": 0.7834854884861697,
+      "macro_f1": 0.883274391657457,
+      "changed_area_error_pixels_per_pair": 828.0,
+      "changed_area_error_fraction_of_grid": 0.000789642333984375,
+      "pairs": 2,
+      "scored_pixels": 2097152,
+      "reference_changed_pixels": 7339,
+      "predicted_changed_pixels": 7647,
+      "new_construction_f1": 0.8230747208703121,
+      "new_construction_precision": 0.7519288609912383,
+      "demolition_f1": 0.0,
+      "demolition_precision": 0.0
+    },
+    "changeformer_matched_grid_tuned": {
+      "changed_f1": 0.7563962808592498,
+      "iou": 0.6082293492832835,
+      "precision": 0.7143895348837209,
+      "recall": 0.8036517236680747,
+      "macro_f1": 0.8777435741987627,
+      "changed_area_error_pixels_per_pair": 1132.5,
+      "changed_area_error_fraction_of_grid": 0.0010800361633300781,
+      "pairs": 2,
+      "scored_pixels": 2097152,
+      "reference_changed_pixels": 7339,
+      "predicted_changed_pixels": 8256,
+      "new_construction_f1": 0.8089980111103491,
+      "new_construction_precision": 0.7143895348837209,
+      "demolition_f1": 0.0,
+      "demolition_precision": 0.0
+    },
+    "fusion_0.50": {
+      "changed_f1": 0.7564447864563294,
+      "iou": 0.6082920792079208,
+      "precision": 0.7144760751059963,
+      "recall": 0.8036517236680747,
+      "macro_f1": 0.8777679467602356,
+      "changed_area_error_pixels_per_pair": 1132.0,
+      "changed_area_error_fraction_of_grid": 0.001079559326171875,
+      "pairs": 2,
+      "scored_pixels": 2097152,
+      "reference_changed_pixels": 7339,
+      "predicted_changed_pixels": 8255,
+      "new_construction_f1": 0.8090534979423868,
+      "new_construction_precision": 0.7144760751059963,
+      "demolition_f1": 0.0,
+      "demolition_precision": 0.0
+    },
+    "fusion_tuned": {
+      "changed_f1": 0.7564447864563294,
+      "iou": 0.6082920792079208,
+      "precision": 0.7144760751059963,
+      "recall": 0.8036517236680747,
+      "macro_f1": 0.8777679467602356,
+      "changed_area_error_pixels_per_pair": 1132.0,
+      "changed_area_error_fraction_of_grid": 0.001079559326171875,
+      "pairs": 2,
+      "scored_pixels": 2097152,
+      "reference_changed_pixels": 7339,
+      "predicted_changed_pixels": 8255,
+      "new_construction_f1": 0.8090534979423868,
+      "new_construction_precision": 0.7144760751059963,
+      "demolition_f1": 0.0,
+      "demolition_precision": 0.0
+    }
+  },
+  "thresholds": {
+    "changeformer": [
+      0.699999988079071,
+      0.75
+    ],
+    "changeformer_matched_grid": [
+      0.5,
+      0.550000011920929
+    ],
+    "fusion": [
+      0.5,
+      0.550000011920929
+    ]
+  },
+  "cache_timing": {
+    "pairs": 8,
+    "changeformer_seconds": 7.002161387999877,
+    "rfdetr_seconds": 1.1259411530008947,
+    "io_seconds": 0.6737147559979348,
+    "seconds": 0.0,
+    "seconds_per_pair": 1.6495242901251004,
+    "reused": true,
+    "source_seconds": 13.196194321000803
+  },
+  "training": {
+    "initial_calibration_f1": 0.3800524934383202,
+    "best_epoch": 1,
+    "parameters": 179682,
+    "epoch_training_seconds": [
+      0.37900333600009617
+    ],
+    "epoch_calibration_seconds": [
+      0.05424599700018007
+    ],
+    "positive_weight": [
+      10.0,
+      10.0
+    ]
+  },
+  "evaluation_timing": {
+    "native_threshold_calibration_seconds": 0.17035422100161668,
+    "heldout_evaluation_seconds": 0.10864781700001913
+  },
+  "runtime_estimate": {
+    "method": "Linear extrapolation from measured pilot stage times; GPU clocks, I/O and dataset composition can vary",
+    "base_models_retrained": false,
+    "plans": {
+      "1_epochs": {
+        "cache_seconds": 6598.0971605004015,
+        "training_seconds": 331.62791900008415,
+        "epoch_selection_seconds": 6.7807496250225086,
+        "native_scoring_seconds": 34.875254750204476,
+        "total_seconds": 6971.381083875713,
+        "planning_range_seconds": [
+          5577.10486710057,
+          10457.071625813569
+        ],
+        "training_pairs": 3500,
+        "calibration_pairs": 250,
+        "fusion_heldout_val_pairs": 250
+      },
+      "20_epochs": {
+        "cache_seconds": 6598.0971605004015,
+        "training_seconds": 6632.558380001683,
+        "epoch_selection_seconds": 135.61499250045017,
+        "native_scoring_seconds": 34.875254750204476,
+        "total_seconds": 13401.14578775274,
+        "planning_range_seconds": [
+          10720.916630202191,
+          20101.718681629107
+        ],
+        "training_pairs": 3500,
+        "calibration_pairs": 250,
+        "fusion_heldout_val_pairs": 250
+      },
+      "optional_final_1000_test_pairs_seconds": 1703.84819862511
+    }
+  },
+  "seconds": 1.4738945249991957
+}

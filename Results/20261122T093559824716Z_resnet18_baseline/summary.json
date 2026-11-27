@@ -1,0 +1,26 @@
+{
+  "status": "completed",
+  "run_type": "baseline",
+  "checkpoint_source": "locally trained from random initialization",
+  "best_epoch": 13,
+  "metrics": {
+    "changed_f1": 0.46434955032733916,
+    "iou": 0.3023797182661717,
+    "precision": 0.5259760047834958,
+    "recall": 0.41564959006506674,
+    "macro_f1": 0.7288743708039834,
+    "changed_area_error_pixels_per_pair": 6899.066,
+    "changed_area_error_fraction_of_grid": 0.006579462051391601,
+    "pairs": 500,
+    "scored_pixels": 524288000,
+    "reference_changed_pixels": 7129912,
+    "predicted_changed_pixels": 5634373,
+    "new_construction_f1": 0.4798320775343964,
+    "new_construction_precision": 0.526385646950778,
+    "demolition_f1": 0.3573518162037637,
+    "demolition_precision": 0.47685549293343366
+  },
+  "checkpoint": "<PROJECT_ROOT>/Runs/20261122T093559824716Z_resnet18_baseline/checkpoints/best.pt",
+  "seconds": 4503.393717231998,
+  "epochs_measured": 15
+}

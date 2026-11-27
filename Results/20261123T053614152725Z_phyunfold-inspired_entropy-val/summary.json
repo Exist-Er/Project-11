@@ -1,0 +1,60 @@
+{
+  "status": "completed",
+  "seconds": 4.4952438880000045,
+  "checkpoint_source": "Frozen calibrated ResNet-18 with PhyUnfold-inspired entropy",
+  "metrics": {
+    "changed_f1": 0.40957125850062787,
+    "iou": 0.25752254584792383,
+    "precision": 0.3817064026830677,
+    "recall": 0.441824802964909,
+    "macro_f1": 0.6995140520322289,
+    "changed_area_error_pixels_per_pair": 11692.9,
+    "changed_area_error_fraction_of_grid": 0.01115121841430664,
+    "pairs": 20,
+    "scored_pixels": 20971520,
+    "reference_changed_pixels": 341056,
+    "predicted_changed_pixels": 394772,
+    "false_positive_pixels": 244085,
+    "false_positive_pixels_per_pair": 12204.25
+  },
+  "methods": {
+    "baseline": {
+      "changed_f1": 0.40884001847540025,
+      "iou": 0.25694463361481884,
+      "precision": 0.37993520012688087,
+      "recall": 0.44250504316006756,
+      "macro_f1": 0.6991240071567756,
+      "changed_area_error_pixels_per_pair": 11781.25,
+      "changed_area_error_fraction_of_grid": 0.011235475540161133,
+      "pairs": 20,
+      "scored_pixels": 20971520,
+      "reference_changed_pixels": 341056,
+      "predicted_changed_pixels": 397223,
+      "false_positive_pixels": 246304,
+      "false_positive_pixels_per_pair": 12315.2
+    },
+    "entropy": {
+      "changed_f1": 0.40957125850062787,
+      "iou": 0.25752254584792383,
+      "precision": 0.3817064026830677,
+      "recall": 0.441824802964909,
+      "macro_f1": 0.6995140520322289,
+      "changed_area_error_pixels_per_pair": 11692.9,
+      "changed_area_error_fraction_of_grid": 0.01115121841430664,
+      "pairs": 20,
+      "scored_pixels": 20971520,
+      "reference_changed_pixels": 341056,
+      "predicted_changed_pixels": 394772,
+      "false_positive_pixels": 244085,
+      "false_positive_pixels_per_pair": 12204.25
+    }
+  },
+  "filter_threshold": 0.18000000715255737,
+  "filter_calibration_recall": 0.458409494818606,
+  "baseline_calibration_subset_recall": 0.45888727617572217,
+  "recall_gap": -0.0006802401951585546,
+  "recall_comparable": true,
+  "verdict": "fewer false-positive pixels",
+  "baseline_true_positive_mean_entropy": 0.7610542133801712,
+  "baseline_false_positive_mean_entropy": 0.7423920311332349
+}

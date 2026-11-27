@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Satellite Change Review</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark" aria-hidden="true">◈</span> Satellite Change Review</div>
+    <nav aria-label="Workspace views">
+      <button id="review-tab" class="tab active" aria-pressed="true">Reviewer</button>
+      <button id="experiments-tab" class="tab" aria-pressed="false">Experiments</button>
+    </nav>
+  </header>
+  <main>
+    <section id="review-view">
+      <div class="heading">
+        <div><h1>Review building changes</h1><p>Compare two dates and draw a permitted area on the after image.</p></div>
+        <span id="checkpoint" class="checkpoint"></span>
+      </div>
+      <div class="layout">
+        <aside class="panel inputs">
+          <label for="model">Model</label>
+          <select id="model" disabled></select>
+          <label for="inference-run">Inference run</label>
+          <select id="inference-run" disabled></select>
+          <div id="footprint-coverage-controls" hidden>
+            <label for="footprint-coverage">Minimum building overlap</label>
+            <select id="footprint-coverage">
+              <option value="70">70%</option>
+              <option value="50">50%</option>
+              <option value="40">40%</option>
+              <option value="30">30%</option>
+            </select>
+            <p class="small">Mark the whole building when this percentage of its area overlaps the change mask.</p>
+          </div>
+          <hr>
+          <h2>Image pair</h2>
+          <label for="sample">S2Looking validation sample</label>
+          <div class="inline"><select id="sample"></select><button id="demo">Load</button></div>
+          <form id="upload">
+            <label for="before-file">Before image</label>
+            <input type="file" id="before-file" accept="image/*" required>
+            <label for="after-file">After image</label>
+            <input type="file" id="after-file" accept="image/*" required>
+            <details>
+              <summary>Reference annotations</summary>
+              <label for="new-file">New construction mask</label>
+              <input type="file" id="new-file" accept="image/png">
+              <label for="demolition-file">Demolition mask</label>
+              <input type="file" id="demolition-file" accept="image/png">
+            </details>
+            <details id="instance-upload" hidden>
+              <summary>Aligned building instances</summary>
+              <p>Optional grayscale ID PNGs. Use 0 for background and a separate value for each building.</p>
+              <label for="before-instances">Before building IDs</label>
+              <input type="file" id="before-instances" accept="image/png">
+              <label for="after-instances">After building IDs</label>
+              <input type="file" id="after-instances" accept="image/png">
+            </details>
+            <button class="primary" type="submit">Analyze images</button>
+          </form>
+          <hr>
+          <h2>Permitted area</h2>
+          <p>Click at least three vertices on the after image. Screening closes the shape.</p>
+          <div class="inline"><button id="undo" disabled>Undo point</button><button id="reset" disabled>Clear</button></div>
+          <button id="screen" class="primary" disabled>Screen polygon</button>
+          <p id="vertex-count" class="small">0 vertices</p>
+        </aside>
+        <div class="workspace">
+          <div class="toolbar">
+            <div class="inline" aria-label="Overlay">
+              <label for="layer">Overlay</label>
+              <select id="layer" disabled>
+                <option value="predicted">Prediction</option>
+                <option value="annotated">Annotation</option>
+                <option value="proposed" hidden disabled>Instances overlapping change</option>
+                <option value="refined" hidden disabled>Whole instances at selected overlap</option>
+                <option value="none">None</option>
+              </select>
+            </div>
+            <div class="legend">
+              <span class="new" data-directional>Construction</span><span class="demolition" data-directional>Demolition</span>
+              <span class="overlap" data-directional>Both labels</span><span class="outside" data-directional>Outside</span>
+              <span id="binary-legend" style="--swatch: #8fb9ff" hidden>Detected change</span>
+            </div>
+          </div>
+          <div class="image-grid">
+            <figure><figcaption>Before <span id="grid-size"></span></figcaption><canvas id="before" width="600" height="600" aria-label="Before satellite image"></canvas></figure>
+            <figure><figcaption>After <span id="draw-hint">Click to draw</span></figcaption><canvas id="after" width="600" height="600" aria-label="After satellite image and permitted area"></canvas></figure>
+          </div>
+          <div id="status" role="status">Load a validation sample or upload a pair to begin.</div>
+          <details id="footprint-details" class="panel results" hidden>
+            <summary>Instance decisions</summary>
+            <p>Construction footprints appear on the after image and demolition on the before image.</p>
+            <p id="footprint-source"></p>
+            <table>
+              <thead><tr><th>Instance</th><th>Change pixels</th><th>Instance area</th><th>Coverage</th><th>Decision</th></tr></thead>
+              <tbody id="footprint-rows"></tbody>
+            </table>
+            <p id="footprint-empty" hidden>No instances overlap the change mask.</p>
+          </details>
+          <section id="results" class="panel results" hidden>
+            <h2>Potential encroachment for human review</h2>
+            <p>Outside percentage is measured against each full construction region.</p>
+            <p id="footprint-screening" hidden></p>
+            <div id="region-tables" class="result-grid"></div>
+          </section>
+        </div>
+      </div>
+    </section>
+    <section id="experiments-view" hidden>
+      <div class="heading"><div><h1>Experiments</h1><p>Review saved metrics and replay recorded learning curves.</p></div></div>
+      <div class="panel experiment">
+        <div class="toolbar"><label for="run">Run</label><select id="run"></select><button id="refresh">Refresh</button></div>
+        <p id="run-detail"></p>
+        <div id="run-metrics" class="metrics"></div>
+        <section id="comparison" hidden>
+          <h2>AnyChange validation comparison</h2>
+          <p id="comparison-detail"></p>
+          <div class="comparison-scroll" tabindex="0" role="region" aria-label="Validation results">
+            <table class="comparison-table">
+              <thead><tr>
+                <th scope="col">Method</th><th scope="col">Recovered</th><th scope="col">Misses recovered</th>
+                <th scope="col">Extra alerts / image</th><th scope="col">Boundary gains</th>
+                <th scope="col">Precision</th><th scope="col">Recall</th><th scope="col">F1</th><th scope="col">IoU</th>
+              </tr></thead>
+              <tbody id="comparison-rows"></tbody>
+            </table>
+          </div>
+        </section>
+        <p id="run-report" hidden><a id="report-link" target="_blank" rel="noopener">Open run report</a></p>
+        <section id="curve-section" hidden>
+          <div class="toolbar"><h2>Learning curves</h2><button id="play">Replay</button></div>
+          <div class="legend" id="curve-legend">
+            <span class="new" data-series="changed_f1">Changed F1</span>
+            <span class="overlap" data-series="new_construction_f1">Construction F1</span>
+            <span class="demolition" data-series="demolition_f1">Demolition F1</span>
+            <span class="outside" data-series="train_loss">Training loss</span>
+          </div>
+          <canvas id="curve" width="1024" height="320" aria-label="Recorded training loss and F1 curves"></canvas>
+          <label for="epoch" id="epoch-label">Epoch</label>
+          <input id="epoch" type="range" min="1" max="1" value="1">
+        </section>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

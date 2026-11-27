@@ -1,0 +1,81 @@
+{
+  "split": "test",
+  "dataset": "<PROJECT_ROOT>/Data/S2Looking",
+  "device": "cpu",
+  "seed": 50,
+  "changeformer": [
+    {
+      "direction": "construction",
+      "run": "20261122T214445952499Z_changeformer-mit-b0-construction_finetune",
+      "checkpoint": "<PROJECT_ROOT>/Runs/20261122T214445952499Z_changeformer-mit-b0-construction_finetune/best.pth",
+      "checkpoint_sha256": "07a9e76976f55bddd09aea8ae814ecde83c9f88dca5d075f8704cc1a18f10811",
+      "model_config": "<PROJECT_ROOT>/Models/ChangeFormer/changeformer_mit-b0_512x512_1M_s2looking.py",
+      "model_config_sha256": "0f00c29cad89a9d87873eedd98be0d462ffb56fdec2c804bdc9929e858b9bd75",
+      "size": 256,
+      "target": "label1",
+      "validation_f1": 0.620570471367158,
+      "initial_checkpoint": "<PROJECT_ROOT>/Models/ChangeFormer/changeformer.pth",
+      "initial_checkpoint_sha256": "94b80c2f367bd0dfaa8464d4e02706a39b3fc57fe8e93cf158abd5def68f8848",
+      "preprocessing": "Image1 then Image2, full-image bilinear resize, Open-CD RGB normalization",
+      "threshold": 0.5,
+      "threshold_source": "Two-class argmax"
+    },
+    {
+      "direction": "demolition",
+      "run": "20261122T220823414836Z_changeformer-mit-b0-demolition_finetune",
+      "checkpoint": "<PROJECT_ROOT>/Runs/20261122T220823414836Z_changeformer-mit-b0-demolition_finetune/best.pth",
+      "checkpoint_sha256": "a9dacc1ec2139d79d84d8935822e74db421a0d6fc680c5361a1a09a58c8eeead",
+      "model_config": "<PROJECT_ROOT>/Models/ChangeFormer/changeformer_mit-b0_512x512_1M_s2looking.py",
+      "model_config_sha256": "0f00c29cad89a9d87873eedd98be0d462ffb56fdec2c804bdc9929e858b9bd75",
+      "size": 256,
+      "target": "label2",
+      "validation_f1": 0.4628877572846118,
+      "initial_checkpoint": "<PROJECT_ROOT>/Models/ChangeFormer/changeformer.pth",
+      "initial_checkpoint_sha256": "94b80c2f367bd0dfaa8464d4e02706a39b3fc57fe8e93cf158abd5def68f8848",
+      "preprocessing": "Image1 then Image2, full-image bilinear resize, Open-CD RGB normalization",
+      "threshold": 0.5,
+      "threshold_source": "Two-class argmax"
+    }
+  ],
+  "sam_backbone": "vit_b",
+  "sam_checkpoint": "<PROJECT_ROOT>/Models/AnyChange/sam_vit_b_01ec64.pth",
+  "sam_checkpoint_sha256": "ec2df62732614e57411cdcf32a23ffdf28910380d03139ee0f4fcbe91eb8c912",
+  "rules": {
+    "min_blob_pixels": 64,
+    "max_blobs_per_direction": 3,
+    "sam_quality": 0.78,
+    "min_blob_coverage": 0.8,
+    "min_footprint_coverage": 0.3,
+    "alternative_blob_coverage": 0.2,
+    "distinct_roof_iou": 0.2,
+    "deduplicate_iou": 0.8,
+    "other_date_iou": 0.4,
+    "other_date_footprint_overlap": 0.6,
+    "other_date_contained_fraction": 0.3,
+    "other_date_containment": 0.8,
+    "min_added_pixels": 16,
+    "appearance_floor": 0.1,
+    "appearance_margin": 0.03,
+    "min_added_changed_fraction": 0.6,
+    "boundary_tolerance_px": 2
+  },
+  "pairs": {
+    "val": [
+      "3431",
+      "923",
+      "3941"
+    ],
+    "test": [
+      "4657",
+      "3415",
+      "4421",
+      "412",
+      "4700",
+      "873",
+      "4441",
+      "2135"
+    ]
+  },
+  "polygons": {},
+  "screening_basis": "original directional ChangeFormer mask"
+}

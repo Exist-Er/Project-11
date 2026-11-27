@@ -1,0 +1,24 @@
+{
+  "status": "completed",
+  "checkpoint_source": "Local fine-tuning from published ChangeFormer weights",
+  "best_epoch": 5,
+  "metrics": {
+    "iou": 0.30114115574728406,
+    "precision": 0.5613042960093083,
+    "recall": 0.39383459344394467,
+    "macro_f1": 0.7305391960948672,
+    "changed_area_error_pixels_per_pair": 2717.582,
+    "changed_area_error_fraction_of_grid": 0.0025916881561279296,
+    "pairs": 500,
+    "scored_pixels": 524288000,
+    "reference_changed_pixels": 2068866,
+    "predicted_changed_pixels": 1451603,
+    "demolition_f1": 0.4628877572846118,
+    "demolition_precision": 0.5613042960093083
+  },
+  "checkpoint": "<PROJECT_ROOT>/Runs/20261122T220823414836Z_changeformer-mit-b0-demolition_finetune/best.pth",
+  "epochs_measured": 5,
+  "last_epoch_seconds": 274.1405960179982,
+  "seconds": 1435.6391882629978,
+  "peak_cuda_allocated_bytes": 344201728
+}

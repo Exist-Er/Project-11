@@ -1,0 +1,27 @@
+{
+  "dataset": "<PROJECT_ROOT>/Data/S2Looking",
+  "split": "test",
+  "model": "resnet18",
+  "binary_target": "label",
+  "scoring_grid": "original dataset pixels",
+  "threshold_candidates": [
+    0.2
+  ],
+  "provenance": {
+    "result_type": "local_retraining",
+    "checkpoint_source": "locally trained from random initialization",
+    "checkpoint": "<PROJECT_ROOT>/Runs/20261122T093559824716Z_resnet18_baseline/checkpoints/best.pt",
+    "checkpoint_sha256": "a1ddee3e1a64ac71821b6989056d85b97695d87c2c9050d9552c8aecf82b659e",
+    "preprocessing": {
+      "date_folders": {
+        "before": "Image2",
+        "after": "Image1"
+      },
+      "input": "RGB, bilinear resize, scale [0, 255] to [-1, 1]",
+      "training_masks": "Independent directions at input resolution, nearest-neighbor resize",
+      "scoring": "Bilinear logit resize to native grid, sigmoid threshold, then directional union"
+    },
+    "device": "cpu",
+    "threshold_protocol": "Maximum binary F1 over fixed validation threshold grid"
+  }
+}

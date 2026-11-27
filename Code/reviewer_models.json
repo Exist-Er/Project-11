@@ -1,0 +1,16 @@
+{
+  "resnet18": {
+    "20261122T093559824716Z_resnet18_baseline": "20261122T111218009108Z_resnet18_evaluate-val"
+  },
+  "resnet18_entropy": {
+    "checkpoint_run": "20261122T093559824716Z_resnet18_baseline",
+    "pilot_run": "20261123T053614152725Z_phyunfold-inspired_entropy-val"
+  },
+  "changeformer": {
+    "training_runs": {
+      "construction": "20261122T214445952499Z_changeformer-mit-b0-construction_finetune",
+      "demolition": "20261122T220823414836Z_changeformer-mit-b0-demolition_finetune"
+    },
+    "calibration_run": null
+  }
+}

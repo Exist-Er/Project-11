@@ -1,0 +1,72 @@
+{
+  "split": "val",
+  "dataset": "<PROJECT_ROOT>/Data/S2Looking",
+  "sample_ids": [
+    "2817",
+    "923",
+    "4036",
+    "3941",
+    "1936",
+    "2275",
+    "971",
+    "4547",
+    "4589",
+    "4384",
+    "2112",
+    "1057",
+    "4334",
+    "997",
+    "1274",
+    "734",
+    "2109",
+    "2314",
+    "4013",
+    "3400",
+    "3868",
+    "929",
+    "4139",
+    "3481",
+    "4618"
+  ],
+  "seed": 50,
+  "date_assisted": true,
+  "smoke": false,
+  "baseline_threshold": 0.5,
+  "lower_thresholds": [
+    0.45,
+    0.4,
+    0.35,
+    0.3,
+    0.25,
+    0.2,
+    0.15,
+    0.1
+  ],
+  "object_rules": {
+    "match_iou": 0.5,
+    "duplicate_iou": 0.8,
+    "boundary_iou": 0.3,
+    "boundary_containment": 0.5,
+    "comparable_alert_gap_per_image": 0.2
+  },
+  "reference_objects": "8-connected components of the binary label mask, used as instance proxies",
+  "predicted_objects": "8-connected components for score maps, individual deduplicated AnyChange masks for proposals",
+  "overlap_matching": "Maximum-cardinality one-to-one IoU matching with baseline matches held fixed",
+  "changeformer_order": [
+    "Image1",
+    "Image2"
+  ],
+  "anychange_order": [
+    "Image2",
+    "Image1"
+  ],
+  "changeformer_checkpoint": "<PROJECT_ROOT>/Models/ChangeFormer/changeformer.pth",
+  "changeformer_checkpoint_sha256": "94b80c2f367bd0dfaa8464d4e02706a39b3fc57fe8e93cf158abd5def68f8848",
+  "changeformer_config": "<PROJECT_ROOT>/Models/ChangeFormer/changeformer_mit-b0_512x512_1M_s2looking.py",
+  "changeformer_config_sha256": "0f00c29cad89a9d87873eedd98be0d462ffb56fdec2c804bdc9929e858b9bd75",
+  "changeformer_device": "cpu",
+  "seed_threshold": 0.8,
+  "min_seed_area": 64,
+  "max_prompts_per_pair": 1,
+  "date_review": "Visually inspected before/after RGB crops around each generated point. Ambiguous cases marked skip."
+}

@@ -1,0 +1,75 @@
+{
+  "split": "val",
+  "dataset": "<PROJECT_ROOT>/Data/S2Looking",
+  "seed": 50,
+  "device": "cpu",
+  "sample_ids": [
+    "4649",
+    "2315",
+    "4384",
+    "3407",
+    "1057",
+    "2277",
+    "770",
+    "967",
+    "4660",
+    "3516",
+    "4065",
+    "2834",
+    "4396",
+    "2112",
+    "4589",
+    "4183",
+    "2146",
+    "3962",
+    "4035",
+    "1278"
+  ],
+  "cutoffs": [
+    70,
+    50,
+    40
+  ],
+  "changeformer": [
+    {
+      "direction": "construction",
+      "run": "20261122T214445952499Z_changeformer-mit-b0-construction_finetune",
+      "checkpoint": "<PROJECT_ROOT>/Runs/20261122T214445952499Z_changeformer-mit-b0-construction_finetune/best.pth",
+      "checkpoint_sha256": "07a9e76976f55bddd09aea8ae814ecde83c9f88dca5d075f8704cc1a18f10811",
+      "model_config": "<PROJECT_ROOT>/Models/ChangeFormer/changeformer_mit-b0_512x512_1M_s2looking.py",
+      "model_config_sha256": "0f00c29cad89a9d87873eedd98be0d462ffb56fdec2c804bdc9929e858b9bd75",
+      "size": 256,
+      "target": "label1",
+      "validation_f1": 0.620570471367158,
+      "initial_checkpoint": "<PROJECT_ROOT>/Models/ChangeFormer/changeformer.pth",
+      "initial_checkpoint_sha256": "94b80c2f367bd0dfaa8464d4e02706a39b3fc57fe8e93cf158abd5def68f8848",
+      "preprocessing": "Image1 then Image2, full-image bilinear resize, Open-CD RGB normalization",
+      "threshold": 0.5,
+      "threshold_source": "Two-class argmax"
+    },
+    {
+      "direction": "demolition",
+      "run": "20261122T220823414836Z_changeformer-mit-b0-demolition_finetune",
+      "checkpoint": "<PROJECT_ROOT>/Runs/20261122T220823414836Z_changeformer-mit-b0-demolition_finetune/best.pth",
+      "checkpoint_sha256": "a9dacc1ec2139d79d84d8935822e74db421a0d6fc680c5361a1a09a58c8eeead",
+      "model_config": "<PROJECT_ROOT>/Models/ChangeFormer/changeformer_mit-b0_512x512_1M_s2looking.py",
+      "model_config_sha256": "0f00c29cad89a9d87873eedd98be0d462ffb56fdec2c804bdc9929e858b9bd75",
+      "size": 256,
+      "target": "label2",
+      "validation_f1": 0.4628877572846118,
+      "initial_checkpoint": "<PROJECT_ROOT>/Models/ChangeFormer/changeformer.pth",
+      "initial_checkpoint_sha256": "94b80c2f367bd0dfaa8464d4e02706a39b3fc57fe8e93cf158abd5def68f8848",
+      "preprocessing": "Image1 then Image2, full-image bilinear resize, Open-CD RGB normalization",
+      "threshold": 0.5,
+      "threshold_source": "Two-class argmax"
+    }
+  ],
+  "model_files_sha256": {
+    "config.json": "41aeed5933ae681d700978ded204c67ec756c775bbaa466ae3b0b11122b5f5c7",
+    "model.safetensors": "f254c1400f780f7ea72a6bc588a2150bf8b4d8845ded7269655e26a275f41ac7",
+    "preprocessor_config.json": "54287bdd487c98a439f9c8c8039b69544dce6fc1735dca50ca4de4d5bbf27382"
+  },
+  "instance_model": "merve/rf-detr-seg-satellite-buildings",
+  "instance_score_threshold": 0.5,
+  "policy": "Union of accepted whole instances; original mask is scored separately"
+}

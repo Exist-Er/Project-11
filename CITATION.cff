@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it and the upstream works listed in THIRD_PARTY.md."
+title: "Satellite Building Change and Encroachment Detection (Project 50)"
+type: software
+authors:
+  - family-names: Negi
+    given-names: Kapil Singh
+keywords:
+  - remote sensing
+  - change detection
+  - semantic segmentation
+  - building footprints
+repository-code: "https://github.com/Exist-Er/Project-11"

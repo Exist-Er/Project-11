@@ -1,0 +1,91 @@
+{
+  "status": "completed",
+  "sam_device": "cpu",
+  "decision_counts": {
+    "val": {
+      "persistent_roof_or_extension_review": 12,
+      "outside_prompt_budget": 43,
+      "weak_two_date_evidence_review": 1
+    },
+    "test": {
+      "persistent_roof_or_extension_review": 18,
+      "outside_prompt_budget": 24,
+      "ambiguous_overlap_review": 3
+    }
+  },
+  "held_out": {
+    "construction": {
+      "original": {
+        "changed_f1": 0.5269223091301743,
+        "iou": 0.3577016422121201,
+        "precision": 0.6956323821845276,
+        "recall": 0.4240729110374341,
+        "macro_f1": 0.7618971067844715,
+        "changed_area_error_pixels_per_pair": 3550.75,
+        "changed_area_error_fraction_of_grid": 0.003386259078979492,
+        "pairs": 8,
+        "scored_pixels": 8388608,
+        "reference_changed_pixels": 68467,
+        "predicted_changed_pixels": 41739,
+        "boundary_precision": 0.2576183272098552,
+        "boundary_recall": 0.16027784924105995,
+        "boundary_f1": 0.19761133859105834
+      },
+      "refined": {
+        "changed_f1": 0.5269223091301743,
+        "iou": 0.3577016422121201,
+        "precision": 0.6956323821845276,
+        "recall": 0.4240729110374341,
+        "macro_f1": 0.7618971067844715,
+        "changed_area_error_pixels_per_pair": 3550.75,
+        "changed_area_error_fraction_of_grid": 0.003386259078979492,
+        "pairs": 8,
+        "scored_pixels": 8388608,
+        "reference_changed_pixels": 68467,
+        "predicted_changed_pixels": 41739,
+        "boundary_precision": 0.2576183272098552,
+        "boundary_recall": 0.16027784924105995,
+        "boundary_f1": 0.19761133859105834
+      },
+      "false_pixels_added": 0,
+      "true_pixels_added": 0
+    },
+    "demolition": {
+      "original": {
+        "changed_f1": 0.5666606051280617,
+        "iou": 0.3953429363313425,
+        "precision": 0.6531763947113834,
+        "recall": 0.5003829145976927,
+        "macro_f1": 0.78240310556147,
+        "changed_area_error_pixels_per_pair": 1482.375,
+        "changed_area_error_fraction_of_grid": 0.0014137029647827148,
+        "pairs": 8,
+        "scored_pixels": 8388608,
+        "reference_changed_pixels": 40479,
+        "predicted_changed_pixels": 31010,
+        "boundary_precision": 0.2742373905164603,
+        "boundary_recall": 0.17957878901842797,
+        "boundary_f1": 0.21703597497556235
+      },
+      "refined": {
+        "changed_f1": 0.5666606051280617,
+        "iou": 0.3953429363313425,
+        "precision": 0.6531763947113834,
+        "recall": 0.5003829145976927,
+        "macro_f1": 0.78240310556147,
+        "changed_area_error_pixels_per_pair": 1482.375,
+        "changed_area_error_fraction_of_grid": 0.0014137029647827148,
+        "pairs": 8,
+        "scored_pixels": 8388608,
+        "reference_changed_pixels": 40479,
+        "predicted_changed_pixels": 31010,
+        "boundary_precision": 0.2742373905164603,
+        "boundary_recall": 0.17957878901842797,
+        "boundary_f1": 0.21703597497556235
+      },
+      "false_pixels_added": 0,
+      "true_pixels_added": 0
+    }
+  },
+  "checkpoint_source": "Directional ChangeFormer and locally prompted SAM ViT-B"
+}

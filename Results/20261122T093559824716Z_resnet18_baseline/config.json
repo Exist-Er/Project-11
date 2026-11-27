@@ -1,0 +1,36 @@
+{
+  "dataset": "<PROJECT_ROOT>/Data/S2Looking",
+  "dataset_release": "S2Looking official splits",
+  "training_split": "train",
+  "scoring_split": "val",
+  "training_pairs": 3500,
+  "scoring_pairs": 500,
+  "sample_ids": "all split IDs",
+  "model_version": "shared-resnet18-signed-difference-v2",
+  "run_type": "baseline",
+  "seed": 50,
+  "preprocessing": {
+    "date_folders": {
+      "before": "Image2",
+      "after": "Image1"
+    },
+    "input": "RGB, bilinear resize, scale [0, 255] to [-1, 1]",
+    "training_masks": "Independent directions at input resolution, nearest-neighbor resize",
+    "scoring": "Bilinear logit resize to native grid, sigmoid threshold, then directional union"
+  },
+  "size": 256,
+  "batch_size": 4,
+  "epochs": 15,
+  "target_full_epochs": 15,
+  "optimizer": "AdamW",
+  "learning_rate": 0.001,
+  "weight_decay": 0.01,
+  "loss": "binary cross-entropy plus soft Dice, averaged over independent directions",
+  "threshold": 0.5,
+  "threshold_protocol": "fixed at configuration before scoring",
+  "checkpoint_source": "locally trained from random initialization",
+  "device": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+  "torch_version": "2.15.0+cu132",
+  "workers": 0,
+  "torch_threads": 4
+}

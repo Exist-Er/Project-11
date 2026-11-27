@@ -1,0 +1,11 @@
+{
+  "dataset": "<PROJECT_ROOT>/Data/S2Looking",
+  "splits": [
+    "train",
+    "val",
+    "test"
+  ],
+  "preview_split": "val",
+  "preview_count": 2,
+  "preprocessing": "Native grids and raw uint8 masks"
+}

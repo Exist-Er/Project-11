@@ -1,0 +1,19 @@
+{
+  "status": "completed",
+  "checkpoint_source": "Local fine-tuning from published ChangeFormer weights",
+  "metrics": {
+    "iou": 0.4057394313224011,
+    "precision": 0.5735549154622384,
+    "recall": 0.5810157413363349,
+    "macro_f1": 0.7868259800036697,
+    "changed_area_error_pixels_per_pair": 4057.453,
+    "changed_area_error_fraction_of_grid": 0.0038694887161254883,
+    "pairs": 1000,
+    "scored_pixels": 1048576000,
+    "reference_changed_pixels": 8819391,
+    "predicted_changed_pixels": 8934114,
+    "new_construction_f1": 0.5772612225022609,
+    "new_construction_precision": 0.5735549154622384
+  },
+  "seconds": 62.23559493399807
+}

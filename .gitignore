@@ -1,0 +1,52 @@
+# Data, local storage, and generated experiment records
+/Data/
+/Archive/
+/Runs/
+/GitHub-Ready/
+/GitHub-Ready.zip
+/project11-initial.bundle
+
+# Third-party assets and model weights
+/Models/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.npz
+*.npy
+
+# Local literature, course materials, imagery and presentation exports
+/Docs/Papers/*.pdf
+/Docs/Project Details/
+/Docs/Architecture-Diagrams/
+/Docs/Presentation-Assets/
+/Docs/*.pdf
+/Docs/*.pptx
+/Docs/Requirement-Demo-Commands.md
+/Docs/Requirements.md
+
+# Environments, caches and tools
+/.venv*/
+/venv/
+__pycache__/
+*.py[cod]
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+/.agents/
+/.aws/
+/.codex/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Editor and OS artifacts
+.idea/
+.vscode/
+*.swp
+.DS_Store

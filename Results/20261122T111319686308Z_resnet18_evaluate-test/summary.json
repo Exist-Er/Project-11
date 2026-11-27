@@ -1,0 +1,31 @@
+{
+  "status": "completed",
+  "dataset": "<PROJECT_ROOT>/Data/S2Looking",
+  "split": "test",
+  "checkpoint_sha256": "a1ddee3e1a64ac71821b6989056d85b97695d87c2c9050d9552c8aecf82b659e",
+  "threshold": 0.2,
+  "metrics": {
+    "changed_f1": 0.4139747408078827,
+    "iou": 0.2610139645687304,
+    "precision": 0.39712118928202905,
+    "recall": 0.43232219910271963,
+    "macro_f1": 0.7032356908066174,
+    "changed_area_error_pixels_per_pair": 7964.129,
+    "changed_area_error_fraction_of_grid": 0.007595185279846191,
+    "pairs": 1000,
+    "scored_pixels": 1048576000,
+    "reference_changed_pixels": 12693468,
+    "predicted_changed_pixels": 13818623,
+    "new_construction_f1": 0.44124382127510653,
+    "new_construction_precision": 0.39742333005309266,
+    "demolition_f1": 0.302223374180646,
+    "demolition_precision": 0.3791629958608592
+  },
+  "calibration_scores": [],
+  "seconds": 110.90136280200022,
+  "inference_seconds": 53.76613147395619,
+  "validation_error_examples": [],
+  "reported_external_inference_seconds": null,
+  "checkpoint_source": "locally trained from random initialization",
+  "result_type": "local_retraining"
+}

@@ -1,0 +1,150 @@
+{
+  "dataset": "<PROJECT_ROOT>/Data/S2Looking",
+  "date_folders": {
+    "before": "Image2",
+    "after": "Image1"
+  },
+  "directional_masks": {
+    "label1": "new construction",
+    "label2": "demolition"
+  },
+  "mask_encodings": {
+    "label": "L: 0 background, 255 change",
+    "label1": "RGB: (0, 0, 0) background, (0, 0, 255) new construction",
+    "label2": "RGB: (0, 0, 0) background, (255, 0, 0) demolition"
+  },
+  "semantics_source": "https://doi.org/10.3390/rs13245094 (Figure 2)",
+  "binary_benchmark_target": "label",
+  "image_validation": "PNG headers and grid sizes; full pixel decode for previews",
+  "splits": {
+    "train": {
+      "expected_pairs": 3500,
+      "complete_pairs": 3500,
+      "missing_by_folder": {
+        "Image1": [],
+        "Image2": [],
+        "label": [],
+        "label1": [],
+        "label2": []
+      },
+      "image_headers": {
+        "RGB (1024, 1024) -> RGB (1024, 1024)": 3500
+      },
+      "mask_values": {
+        "label": [
+          0,
+          255
+        ],
+        "label1": [
+          0,
+          255
+        ],
+        "label2": [
+          0,
+          255
+        ]
+      },
+      "checked_masks": 3500,
+      "new_pixels": 32562812,
+      "demolished_pixels": 15656011,
+      "supplied_binary_pixels": 46729610,
+      "directional_overlap_pixels": 1489213,
+      "pairs_with_directional_overlap": 888,
+      "supplied_only_pixels": 0,
+      "directional_only_pixels": 0,
+      "pairs_with_union_mismatch": 0,
+      "union_mismatches": [],
+      "errors": []
+    },
+    "val": {
+      "expected_pairs": 500,
+      "complete_pairs": 500,
+      "missing_by_folder": {
+        "Image1": [],
+        "Image2": [],
+        "label": [],
+        "label1": [],
+        "label2": []
+      },
+      "image_headers": {
+        "RGB (1024, 1024) -> RGB (1024, 1024)": 500
+      },
+      "mask_values": {
+        "label": [
+          0,
+          255
+        ],
+        "label1": [
+          0,
+          255
+        ],
+        "label2": [
+          0,
+          255
+        ]
+      },
+      "checked_masks": 500,
+      "new_pixels": 5247407,
+      "demolished_pixels": 2068866,
+      "supplied_binary_pixels": 7129912,
+      "directional_overlap_pixels": 186361,
+      "pairs_with_directional_overlap": 127,
+      "supplied_only_pixels": 0,
+      "directional_only_pixels": 0,
+      "pairs_with_union_mismatch": 0,
+      "union_mismatches": [],
+      "errors": []
+    },
+    "test": {
+      "expected_pairs": 1000,
+      "complete_pairs": 1000,
+      "missing_by_folder": {
+        "Image1": [],
+        "Image2": [],
+        "label": [],
+        "label1": [],
+        "label2": []
+      },
+      "image_headers": {
+        "RGB (1024, 1024) -> RGB (1024, 1024)": 1000
+      },
+      "mask_values": {
+        "label": [
+          0,
+          255
+        ],
+        "label1": [
+          0,
+          255
+        ],
+        "label2": [
+          0,
+          255
+        ]
+      },
+      "checked_masks": 1000,
+      "new_pixels": 8819391,
+      "demolished_pixels": 4246571,
+      "supplied_binary_pixels": 12693468,
+      "directional_overlap_pixels": 372494,
+      "pairs_with_directional_overlap": 248,
+      "supplied_only_pixels": 0,
+      "directional_only_pixels": 0,
+      "pairs_with_union_mismatch": 0,
+      "union_mismatches": [],
+      "errors": []
+    }
+  },
+  "cross_split_ids": {
+    "train/val": [],
+    "train/test": [],
+    "val/test": []
+  },
+  "passed": true,
+  "previews": [
+    "<PROJECT_ROOT>/Runs/20261122T081933107007Z_s2looking_audit/examples/val_3431.png",
+    "<PROJECT_ROOT>/Runs/20261122T081933107007Z_s2looking_audit/examples/val_3583.png"
+  ],
+  "status": "passed",
+  "seconds": 140.66
+}

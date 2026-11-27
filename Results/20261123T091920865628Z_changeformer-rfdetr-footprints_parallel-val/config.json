@@ -1,0 +1,2346 @@
+{
+  "split": "val",
+  "dataset": "<PROJECT_ROOT>/Data/S2Looking",
+  "seed": 50,
+  "device": "cuda",
+  "sample_ids": [
+    "4183",
+    "3868",
+    "3142",
+    "286",
+    "1147",
+    "3962",
+    "34",
+    "2390",
+    "2022",
+    "3170",
+    "1078",
+    "3166",
+    "4712",
+    "3791",
+    "3368",
+    "4817",
+    "1309",
+    "284",
+    "3583",
+    "4020",
+    "571",
+    "2609",
+    "512",
+    "2000",
+    "3647",
+    "1964",
+    "771",
+    "1707",
+    "3431",
+    "982",
+    "4690",
+    "3941",
+    "4449",
+    "4714",
+    "869",
+    "929",
+    "4231",
+    "2416",
+    "3397",
+    "4310",
+    "2654",
+    "1482",
+    "4374",
+    "556",
+    "983",
+    "557",
+    "2975",
+    "573",
+    "1064",
+    "88",
+    "734",
+    "3047",
+    "840",
+    "421",
+    "2340",
+    "1242",
+    "4664",
+    "2927",
+    "3108",
+    "2073",
+    "2465",
+    "2451",
+    "4252",
+    "2888",
+    "3171",
+    "2404",
+    "1016",
+    "3532",
+    "3751",
+    "4880",
+    "4547",
+    "609",
+    "1118",
+    "4680",
+    "2277",
+    "1885",
+    "3253",
+    "3809",
+    "4693",
+    "4618",
+    "4722",
+    "1580",
+    "1447",
+    "3261",
+    "844",
+    "760",
+    "346",
+    "882",
+    "3294",
+    "4307",
+    "810",
+    "4572",
+    "2447",
+    "1855",
+    "4258",
+    "3221",
+    "3750",
+    "4892",
+    "2111",
+    "4874",
+    "4535",
+    "950",
+    "3667",
+    "4057",
+    "1154",
+    "4554",
+    "851",
+    "4396",
+    "501",
+    "1076",
+    "4280",
+    "4980",
+    "3776",
+    "1269",
+    "2326",
+    "2046",
+    "1428",
+    "3746",
+    "753",
+    "2285",
+    "1415",
+    "3666",
+    "4743",
+    "4196",
+    "2501",
+    "1207",
+    "2493",
+    "4942",
+    "3087",
+    "4637",
+    "4351",
+    "3145",
+    "1056",
+    "3032",
+    "2105",
+    "2112",
+    "967",
+    "3481",
+    "2025",
+    "2548",
+    "3946",
+    "4334",
+    "4329",
+    "235",
+    "4720",
+    "2766",
+    "3337",
+    "1320",
+    "477",
+    "4417",
+    "38",
+    "442",
+    "3549",
+    "4839",
+    "4691",
+    "2464",
+    "3030",
+    "1937",
+    "4243",
+    "180",
+    "1045",
+    "4123",
+    "2917",
+    "4735",
+    "3581",
+    "2080",
+    "854",
+    "3636",
+    "2563",
+    "3829",
+    "3069",
+    "168",
+    "2813",
+    "4776",
+    "2528",
+    "4457",
+    "4138",
+    "4045",
+    "1212",
+    "3847",
+    "3526",
+    "2399",
+    "3513",
+    "3824",
+    "2910",
+    "1189",
+    "662",
+    "622",
+    "3186",
+    "3396",
+    "1453",
+    "2803",
+    "3103",
+    "3062",
+    "2273",
+    "3446",
+    "1100",
+    "3305",
+    "1921",
+    "971",
+    "1278",
+    "547",
+    "4035",
+    "465",
+    "3401",
+    "1206",
+    "2004",
+    "1590",
+    "2959",
+    "4649",
+    "3183",
+    "408",
+    "4527",
+    "789",
+    "4808",
+    "4384",
+    "2337",
+    "2518",
+    "1302",
+    "2539",
+    "3753",
+    "4902",
+    "2692",
+    "2406",
+    "2082",
+    "4883",
+    "2715",
+    "324",
+    "2361",
+    "44",
+    "3199",
+    "3341",
+    "1942",
+    "4121",
+    "4677",
+    "4872",
+    "568",
+    "3383",
+    "1593",
+    "508",
+    "2208",
+    "2075",
+    "3131",
+    "1405",
+    "581",
+    "2606",
+    "237",
+    "3053",
+    "1522",
+    "2315",
+    "2188",
+    "527",
+    "1001",
+    "2536",
+    "1648",
+    "2365",
+    "4139",
+    "2314",
+    "583",
+    "3400",
+    "4255",
+    "3363",
+    "4316",
+    "574",
+    "4126",
+    "2245",
+    "3588",
+    "2619",
+    "130",
+    "2164",
+    "3074",
+    "4738",
+    "4178",
+    "2109",
+    "2834",
+    "3506",
+    "2347",
+    "2127",
+    "999",
+    "2072",
+    "1808",
+    "4319",
+    "2259",
+    "3901",
+    "3343",
+    "3762",
+    "4685",
+    "206",
+    "2817",
+    "2146",
+    "4239",
+    "2582",
+    "2174",
+    "1936",
+    "4773",
+    "3309",
+    "4065",
+    "3990",
+    "156",
+    "253",
+    "2184",
+    "2443",
+    "3036",
+    "1723",
+    "1356",
+    "3920",
+    "3873",
+    "4509",
+    "3596",
+    "3353",
+    "4122",
+    "4804",
+    "1069",
+    "2637",
+    "2956",
+    "4127",
+    "1944",
+    "1188",
+    "852",
+    "2275",
+    "51",
+    "4461",
+    "2576",
+    "1131",
+    "4013",
+    "146",
+    "4036",
+    "439",
+    "3152",
+    "3086",
+    "801",
+    "4133",
+    "895",
+    "2468",
+    "1057",
+    "199",
+    "2708",
+    "3970",
+    "3516",
+    "4209",
+    "770",
+    "1329",
+    "4430",
+    "1383",
+    "4660",
+    "1981",
+    "652",
+    "3996",
+    "2201",
+    "3685",
+    "2830",
+    "4078",
+    "2226",
+    "4244",
+    "2591",
+    "3346",
+    "1135",
+    "4950",
+    "1803",
+    "3097",
+    "318",
+    "1554",
+    "165",
+    "3955",
+    "2681",
+    "1825",
+    "2405",
+    "4927",
+    "627",
+    "1224",
+    "1425",
+    "2312",
+    "2411",
+    "4221",
+    "3173",
+    "4480",
+    "2097",
+    "3438",
+    "22",
+    "1763",
+    "2547",
+    "1054",
+    "4317",
+    "4550",
+    "1529",
+    "1502",
+    "1350",
+    "4466",
+    "4479",
+    "3149",
+    "2793",
+    "2170",
+    "2966",
+    "3617",
+    "1217",
+    "502",
+    "4144",
+    "1819",
+    "759",
+    "1112",
+    "2339",
+    "3851",
+    "4198",
+    "4983",
+    "3658",
+    "3568",
+    "1128",
+    "3007",
+    "4342",
+    "4395",
+    "4704",
+    "2728",
+    "2322",
+    "1780",
+    "2769",
+    "72",
+    "3523",
+    "1231",
+    "2776",
+    "3992",
+    "2494",
+    "4263",
+    "1996",
+    "4481",
+    "1373",
+    "486",
+    "1020",
+    "3197",
+    "2645",
+    "4713",
+    "1704",
+    "1451",
+    "1576",
+    "27",
+    "2595",
+    "3521",
+    "3119",
+    "3565",
+    "1868",
+    "4766",
+    "2789",
+    "764",
+    "4613",
+    "2598",
+    "1079",
+    "3453",
+    "3284",
+    "4741",
+    "1160",
+    "1439",
+    "1899",
+    "1454",
+    "490",
+    "3121",
+    "1646",
+    "4025",
+    "4391",
+    "703",
+    "2016",
+    "1661",
+    "923",
+    "940",
+    "4313",
+    "3838",
+    "3274",
+    "2785",
+    "431",
+    "1943",
+    "4422",
+    "2718",
+    "138",
+    "955",
+    "3545",
+    "3308",
+    "3407",
+    "2463",
+    "997",
+    "1412",
+    "1859",
+    "6",
+    "1553",
+    "3599",
+    "4815",
+    "183",
+    "3405",
+    "4802",
+    "2839",
+    "1274",
+    "1822",
+    "4141",
+    "1592",
+    "4747",
+    "4589",
+    "1340",
+    "4076",
+    "419",
+    "4299",
+    "1389",
+    "4273",
+    "3598"
+  ],
+  "cutoffs": [
+    70,
+    50,
+    40
+  ],
+  "changeformer": [
+    {
+      "direction": "construction",
+      "run": "20261122T214445952499Z_changeformer-mit-b0-construction_finetune",
+      "checkpoint": "<PROJECT_ROOT>/Runs/20261122T214445952499Z_changeformer-mit-b0-construction_finetune/best.pth",
+      "checkpoint_sha256": "07a9e76976f55bddd09aea8ae814ecde83c9f88dca5d075f8704cc1a18f10811",
+      "model_config": "<PROJECT_ROOT>/Models/ChangeFormer/changeformer_mit-b0_512x512_1M_s2looking.py",
+      "model_config_sha256": "0f00c29cad89a9d87873eedd98be0d462ffb56fdec2c804bdc9929e858b9bd75",
+      "size": 256,
+      "target": "label1",
+      "validation_f1": 0.620570471367158,
+      "initial_checkpoint": "<PROJECT_ROOT>/Models/ChangeFormer/changeformer.pth",
+      "initial_checkpoint_sha256": "94b80c2f367bd0dfaa8464d4e02706a39b3fc57fe8e93cf158abd5def68f8848",
+      "preprocessing": "Image1 then Image2, full-image bilinear resize, Open-CD RGB normalization",
+      "threshold": 0.5,
+      "threshold_source": "Two-class argmax"
+    },
+    {
+      "direction": "demolition",
+      "run": "20261122T220823414836Z_changeformer-mit-b0-demolition_finetune",
+      "checkpoint": "<PROJECT_ROOT>/Runs/20261122T220823414836Z_changeformer-mit-b0-demolition_finetune/best.pth",
+      "checkpoint_sha256": "a9dacc1ec2139d79d84d8935822e74db421a0d6fc680c5361a1a09a58c8eeead",
+      "model_config": "<PROJECT_ROOT>/Models/ChangeFormer/changeformer_mit-b0_512x512_1M_s2looking.py",
+      "model_config_sha256": "0f00c29cad89a9d87873eedd98be0d462ffb56fdec2c804bdc9929e858b9bd75",
+      "size": 256,
+      "target": "label2",
+      "validation_f1": 0.4628877572846118,
+      "initial_checkpoint": "<PROJECT_ROOT>/Models/ChangeFormer/changeformer.pth",
+      "initial_checkpoint_sha256": "94b80c2f367bd0dfaa8464d4e02706a39b3fc57fe8e93cf158abd5def68f8848",
+      "preprocessing": "Image1 then Image2, full-image bilinear resize, Open-CD RGB normalization",
+      "threshold": 0.5,
+      "threshold_source": "Two-class argmax"
+    }
+  ],
+  "model_files_sha256": {
+    "config.json": "41aeed5933ae681d700978ded204c67ec756c775bbaa466ae3b0b11122b5f5c7",
+    "model.safetensors": "f254c1400f780f7ea72a6bc588a2150bf8b4d8845ded7269655e26a275f41ac7",
+    "preprocessor_config.json": "54287bdd487c98a439f9c8c8039b69544dce6fc1735dca50ca4de4d5bbf27382"
+  },
+  "instance_model": "merve/rf-detr-seg-satellite-buildings",
+  "instance_score_threshold": 0.5,
+  "policy": "Union of accepted whole instances; original mask is scored separately",
+  "schema_version": 2,
+  "split_pairs": 500,
+  "selected_pairs": 500,
+  "full_split": true,
+  "input_sizes": {
+    "changeformer": [
+      256,
+      256
+    ],
+    "rfdetr": {
+      "height": 432,
+      "width": 432
+    }
+  },
+  "scoring_grid": "original dataset pixels",
+  "inference_policy": "two parallel persistent CUDA workers; compatible cached predictions reused",
+  "cache_provenance": {
+    "4183": {
+      "run": "20261123T090654517513Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "3868": {
+      "run": "20261123T090654517513Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "3142": {
+      "run": "20261123T090654517513Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "286": {
+      "run": "20261123T090654517513Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "1147": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "3962": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "34": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "2390": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "2022": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "3170": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "1078": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "3166": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "4712": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "3791": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "3368": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "4817": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "1309": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "284": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "3583": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "4020": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "571": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "2609": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "512": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "2000": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "3647": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "1964": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "771": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "1707": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "3431": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "982": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "4690": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "3941": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "4449": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "4714": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "869": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "929": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "4231": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "2416": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "3397": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "4310": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "2654": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "1482": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "4374": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "556": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "983": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "557": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "2975": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "573": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "1064": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "88": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "734": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "3047": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "840": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "421": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "2340": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "1242": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "4664": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "2927": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "3108": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "2073": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "2465": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "2451": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "4252": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "2888": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "3171": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "2404": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "1016": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "3532": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "3751": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "4880": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "4547": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "609": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "1118": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "4680": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "2277": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "1885": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "3253": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "3809": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "4693": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "4618": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "4722": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "1580": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "1447": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "3261": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "844": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "760": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "346": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "882": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "3294": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "4307": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "810": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "4572": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "2447": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "1855": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "4258": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "3221": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "3750": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "4892": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "2111": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "4874": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "4535": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "950": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "3667": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "4057": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "1154": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "4554": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "851": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "4396": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "501": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "1076": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "4280": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "4980": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "3776": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "1269": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "2326": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "2046": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "1428": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "3746": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "753": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "2285": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "1415": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "3666": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "4743": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "4196": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "2501": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "1207": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "2493": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "4942": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "3087": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "4637": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "4351": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "3145": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "1056": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "3032": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "2105": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "2112": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "967": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "3481": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "2025": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "2548": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "3946": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "4334": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "4329": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "235": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "4720": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "2766": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "3337": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "1320": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "477": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "4417": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "38": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "442": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "3549": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "4839": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "4691": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "2464": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "3030": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "1937": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "4243": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "180": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "1045": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "4123": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "2917": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "4735": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "3581": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "2080": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "854": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "3636": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "2563": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "3829": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "3069": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "168": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "2813": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "4776": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "2528": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "4457": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "4138": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "4045": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "1212": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "3847": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "3526": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "2399": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "3513": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "3824": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "2910": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "1189": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "662": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "622": {
+      "run": "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cuda"
+    },
+    "3186": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "3396": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "1453": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "2803": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "3103": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "3062": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "2273": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "3446": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "1100": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "3305": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "1921": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "971": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "1278": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "547": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "4035": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "465": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "3401": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "1206": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "2004": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "1590": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "2959": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "4649": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "3183": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "408": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "4527": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "789": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "4808": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "4384": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "2337": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "2518": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "1302": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "2539": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "3753": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "4902": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "2692": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "2406": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "2082": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "4883": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "2715": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "324": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "2361": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "44": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "3199": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "3341": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "1942": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "4121": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "4677": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "4872": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "568": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "3383": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "1593": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "508": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "2208": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "2075": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "3131": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "1405": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "581": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "2606": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "237": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "3053": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "1522": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "2315": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "2188": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "527": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "1001": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "2536": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "1648": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "2365": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "4139": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "2314": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "583": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "3400": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "4255": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "3363": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "4316": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "574": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "4126": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "2245": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "3588": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "2619": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "130": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "2164": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "3074": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "4738": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "4178": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "2109": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "2834": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "3506": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "2347": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "2127": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "999": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "2072": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "1808": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "4319": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "2259": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "3901": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "3343": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "3762": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "4685": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "206": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "2817": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "2146": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "4239": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "2582": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "2174": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "1936": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "4773": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "3309": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "4065": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "3990": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "156": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "253": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "2184": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "2443": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "3036": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "1723": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "1356": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "3920": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "3873": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "4509": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "3596": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "3353": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "4122": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "4804": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "1069": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "2637": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "2956": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "4127": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "1944": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "1188": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "852": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "2275": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "51": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "4461": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "2576": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "1131": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "4013": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "146": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "4036": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "439": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "3152": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "3086": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "801": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "4133": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "895": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "2468": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "1057": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "199": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "2708": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "3970": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "3516": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "4209": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "770": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "1329": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "4430": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "1383": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "4660": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "1981": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "652": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "3996": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "2201": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "3685": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "2830": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "4078": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "2226": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "4244": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "2591": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "3346": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "1135": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "4950": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "1803": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "3097": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "318": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "1554": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "165": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "3955": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "2681": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "1825": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "2405": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "4927": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "627": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "1224": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "1425": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "2312": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "2411": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "4221": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "3173": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "4480": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "2097": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "3438": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "22": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "1763": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "2547": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "1054": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "4317": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "4550": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "1529": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "1502": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "1350": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "4466": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "4479": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "3149": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "2793": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "2170": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "2966": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "3617": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "1217": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "502": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "4144": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "1819": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "759": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "1112": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "2339": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "3851": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "4198": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "4983": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "3658": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "3568": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "1128": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "3007": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "4342": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "4395": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "4704": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "2728": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "2322": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "1780": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "2769": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "72": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "3523": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "1231": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "2776": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "3992": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "2494": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "4263": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "1996": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "4481": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "1373": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "486": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "1020": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "3197": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "2645": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "4713": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "1704": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "1451": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "1576": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "27": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "2595": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "3521": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "3119": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "3565": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "1868": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "4766": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "2789": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    },
+    "764": {
+      "run": "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+      "device": "cpu"
+    }
+  },
+  "superseded_runs": [
+    "20261123T084959964938Z_changeformer-rfdetr-footprints_baseline",
+    "20261123T085156039270Z_changeformer-rfdetr-footprints_baseline",
+    "20261123T090654517513Z_changeformer-rfdetr-footprints_baseline"
+  ]
+}
