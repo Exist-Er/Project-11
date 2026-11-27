@@ -2,7 +2,7 @@
 
 **Status:** Academic project completed (November 2026). Development on hiatus.
 
-Repository: [Exist-Er/Project-11](https://github.com/Exist-Er/Project-11).
+Repository: [Exist-Er/Project-11](https://github.com/Exist-Er/Project-11). Original project code is released under the [MIT license](LICENSE).
 
 A research prototype for identifying new construction and demolition from satellite imagery and screening potential encroachment against a reviewer-supplied permitted area.
 

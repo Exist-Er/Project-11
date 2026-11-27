@@ -1,6 +1,6 @@
 # Third-party sources, licenses and attribution
 
-This project uses external scientific methods, software, datasets and pretrained models. Their respective terms apply separately. The project owner has not yet selected a license for their original contributions. MIT is a reasonable permissive choice for original code if the owner wants to allow reuse, modification and redistribution. Apache-2.0 is another option with express patent terms. Choose and add the corresponding LICENSE only after confirming ownership and any course/institution restrictions.
+This project uses external scientific methods, software, datasets and pretrained models. Their respective terms apply separately. Original project code is licensed under the MIT license in [LICENSE](LICENSE).
 
 ## Software and model assets
 
